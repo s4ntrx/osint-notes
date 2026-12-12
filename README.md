@@ -98,7 +98,7 @@ Investigation directory — tools, feeds, and sources.
 | [TweeterID](https://tweeterid.com/) | Type in any Twitter ID or @handle below, and it will be converted into the… |
 | [twintproject/twint](https://github.com/twintproject/twint) | Twint is an advanced Twitter scraping tool written in Python that allows for… |
 | [Username Online](https://usernameonline.com/) | Username Online is a service designed for OSINT practitioners to check if a username… |
-| [Usersearch](https://usersearch.org/) | Find someone by username or email on Social Networks, Dating Sites, Forums, Crypto… |
+| [UserSearch](https://usersearch.com/) | Username, email and phone research with integrated premium OSINT data; some username checks need no account, while full access requires an account and premium data is paid. |
 | [WhatsMyName](https://whatsmyname.app/) | Fast username enumeration 500+ sites |
 
 ### Documents & Files
